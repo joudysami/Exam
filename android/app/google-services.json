@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131714247193",
+    "project_id": "exam-f4872",
+    "storage_bucket": "exam-f4872.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131714247193:android:2b66c25fddceff06eb5888",
+        "android_client_info": {
+          "package_name": "com.example.exam_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDN_UokMAReVv5HUme7ZGHqNfD_6o5MsbA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
